@@ -1,0 +1,17 @@
+# LangChain core components
+langchain-core
+
+# Hugging Face embedding model integration
+langchain-huggingface
+
+# PostgreSQL + pgvector integration
+langchain-postgres
+
+# Ollama integration
+langchain-ollama
+
+# Local embedding model dependencies
+sentence-transformers
+
+# PostgreSQL database driver
+psycopg[binary]

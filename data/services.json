@@ -1,0 +1,86 @@
+[
+  {
+    "id": "NC-01",
+    "name": "NovaCore Inventory API",
+    "category": "Asset Management",
+    "description": "Internal REST API used to track company hardware assets and their assignments.",
+    "authentication": "HMAC-SHA256 signed requests",
+    "port": 8142,
+    "database": "PostgreSQL",
+    "data_retention": "4 years",
+    "responsible_team": "Asset Operations"
+  },
+  {
+    "id": "NC-02",
+    "name": "NovaCore Employee Portal",
+    "category": "Human Resources",
+    "description": "Internal employee portal for accessing company policies and submitting requests.",
+    "authentication": "OpenID Connect",
+    "session_timeout": "37 minutes",
+    "technology": "Python FastAPI",
+    "responsible_team": "Internal Applications"
+  },
+  {
+    "id": "NC-03",
+    "name": "NovaCore Backup Service",
+    "category": "Data Protection",
+    "description": "Internal backup solution for critical company systems.",
+    "backup_frequency": "Every 6 hours",
+    "retention_period": "21 days",
+    "encryption": "AES-256-GCM",
+    "storage_location": "Backup cluster B-7",
+    "recovery_time_objective": "45 minutes",
+    "responsible_team": "Infrastructure Operations"
+  },
+  {
+    "id": "NC-04",
+    "name": "NovaCore Authentication Gateway",
+    "category": "Identity and Access Management",
+    "description": "Central authentication gateway for internal enterprise services.",
+    "authentication_protocol": "OAuth 2.0",
+    "access_token_lifetime": "19 minutes",
+    "refresh_token_lifetime": "9 hours",
+    "responsible_team": "Identity Security"
+  },
+  {
+    "id": "NC-05",
+    "name": "NovaCore Monitoring Platform",
+    "category": "Observability",
+    "description": "Monitoring platform collecting infrastructure and application metrics.",
+    "metrics_collection_interval": "17 seconds",
+    "alert_threshold": "CPU usage above 83% for 4 consecutive minutes",
+    "storage_retention": "63 days",
+    "responsible_team": "Site Reliability Engineering"
+  },
+  {
+    "id": "NC-06",
+    "name": "NovaCore Deployment Service",
+    "category": "DevOps",
+    "description": "Internal deployment automation service for production applications.",
+    "deployment_strategy": "Blue-Green Deployment",
+    "deployment_window": "Helios-42",
+    "rollback_timeout": "8 minutes",
+    "responsible_team": "Platform Engineering"
+  },
+  {
+    "id": "NC-07",
+    "name": "NovaCore Logging Service",
+    "category": "Log Management",
+    "description": "Centralized log collection and analysis platform for company systems.",
+    "log_retention": "47 days",
+    "storage_format": "JSON Lines",
+    "log_ingestion_protocol": "OpenTelemetry Protocol",
+    "responsible_team": "Observability Engineering"
+  },
+  {
+    "id": "NC-08",
+    "name": "NovaCore Database Cluster",
+    "category": "Database Infrastructure",
+    "description": "Primary PostgreSQL database infrastructure used by internal applications.",
+    "postgresql_version": "16",
+    "replication_mode": "Synchronous replication",
+    "maximum_replication_lag": "250 milliseconds",
+    "maintenance_window": "Sunday 02:15–03:00 UTC",
+    "responsible_team": "Database Reliability"
+  }
+]
